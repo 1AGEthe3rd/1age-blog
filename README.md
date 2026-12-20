@@ -1,2 +1,7 @@
-# 1age-blog
-The official 3D publishing and discovery platform for the 1AGE ecosystem. Explore development updates, stories, announcements, and creative projects in an immersive virtual environment.
+# 1AGE Blog
+
+**Publishing**
+
+Follow publishing projects, stories and development updates from 1AGE.
+
+[1AGE](https://1age.com/about/) connects the digital and physical economies. Public features vary by release.
